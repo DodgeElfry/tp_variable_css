@@ -1,34 +1,53 @@
 .dashboard {
-  display: flex;
-  min-height: 100vh;
+  display: var(--flex-display);
+  min-height: var(--dashboard-min-height);
 }
 
 .sidebar {
-  width: 200px;
+  width: var(--sidebar-width);
   padding: var(--spacing-md);
   background: var(--color-primary);
-  color: white;
+  color: var(--color-text);
 }
 
 .sidebar a {
-  display: block;
-  color: white;
-  margin: var(--spacing-sm) 0;
-  text-decoration: none;
+  display: var(--block-display);
+  color: var(--color-text);
+  margin: var(--spacing-sm) var(--margin-one);
+  text-decoration: var(--no-decoration);
+}
+
+.sidebar a:focus{
+  color: var(--color-secondary);
+  font-weight: var(--font-active);
 }
 
 .main {
-  flex: 1;
+  flex: var(--main-flex);
   padding: var(--spacing-lg);
 }
 
 .header {
-  display: flex;
-  justify-content: space-between;
+  display: var(--flex-display);
+  justify-content: var(--justify-ct);
   margin-bottom: var(--spacing-lg);
 }
 
 .cards {
-  display: flex;
+  display: var(--flex-display);
   gap: var(--spacing-md);
+}
+
+@media (max-width: 480px){
+  .dashboard, .header, .cards{
+    flex-direction: var(--mobile-flex-dir);
+  }
+
+  .sidebar{
+    width: var(--mobile-width);
+  }
+
+  .header{
+    gap: var(--spacing-md);
+  }
 }
