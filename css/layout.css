@@ -1,0 +1,34 @@
+.dashboard {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 200px;
+  padding: var(--spacing-md);
+  background: var(--color-primary);
+  color: white;
+}
+
+.sidebar a {
+  display: block;
+  color: white;
+  margin: var(--spacing-sm) 0;
+  text-decoration: none;
+}
+
+.main {
+  flex: 1;
+  padding: var(--spacing-lg);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: var(--spacing-lg);
+}
+
+.cards {
+  display: flex;
+  gap: var(--spacing-md);
+}

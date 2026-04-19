@@ -1,0 +1,25 @@
+.button {
+  background: var(--color-primary);
+  color: white;
+  border: none;
+  padding: var(--spacing-sm) var(--spacing-md);
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+
+.card {
+  background: var(--color-card);
+  padding: var(--spacing-md);
+  border-radius: var(--radius);
+}
+
+.badge {
+  padding: var(--spacing-sm);
+  border-radius: var(--radius);
+  font-size: 12px;
+}
+
+.badge.error {
+  background: red;
+  color: white;
+}
