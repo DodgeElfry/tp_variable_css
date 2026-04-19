@@ -6,17 +6,52 @@
   --color-text: #111827;
   --color-card: #ffffff;
 
+  /*status color*/
+  --success: green;
+  --warning: orangered;
+  --error: red;
+
+  /*margin & padding*/
+  --margin-default: 0 0;
+  --margin-one: 0;
+  --padding-default: 0 0;
+
   /* Typography */
   --font-size-base: 16px;
   --font-size-lg: 24px;
+  --font-size-bdg: 12px;
+  --font-family: Arial, sans-serif;
 
   /* Spacing */
   --spacing-sm: 8px;
   --spacing-md: 16px;
   --spacing-lg: 32px;
 
+  /*Box*/
+  --box-sizing: border-box;
+  --border-default: none;
+
   /* Radius */
   --radius: 8px;
+
+  /*bouton*/
+  --cursor-btn: pointer;
+  --btn-opacity: 0.8;
+  --default-transition: all 300ms;
+
+  /*Display*/
+  --flex-display: flex;
+  --block-display: block;
+  --justify-ct: space-between;
+  --main-flex: 1;
+  --mobile-flex-dir: column;
+  --mobile-width: 100vh;
+
+  /*Tag*/
+  --dashboard-min-height: 100vh;
+  --sidebar-width: 200px;
+  --no-decoration: none;
+  --font-active: bold;
 }
 
 /* Dark theme */
@@ -24,4 +59,10 @@
   --color-bg: #111827;
   --color-text: #f9fafb;
   --color-card: #1f2937;
+}
+
+.theme-alt {
+  --color-bg: #1a5349;
+  --color-text: #e5e7eb;
+  --color-card: #469356;
 }

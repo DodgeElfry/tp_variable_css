@@ -1,8 +1,8 @@
 body {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: Arial, sans-serif;
+  margin: var(--margin-default);
+  padding: var(--padding-default);
+  box-sizing: var(--box-sizing);
+  font-family: var(--font-family);
   background: var(--color-bg);
   color: var(--color-text);
   font-size: var(--font-size-base);
@@ -11,5 +11,5 @@ body {
 h1,
 h2,
 h3 {
-  margin: 0 0 var(--spacing-sm);
+  margin: var(--margin-default) var(--spacing-sm);
 }
